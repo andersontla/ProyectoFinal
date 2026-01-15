@@ -1,0 +1,10 @@
+package modelo;
+
+public enum TipoIncidente {
+    MALWARE,
+    PHISHING_Y_FRAUDE,
+    DDOS,
+    ACCESO_NO_AUTORIZADO_INTRUSION,
+    PERDIDA_O_ROBO_DE_DATOS,
+    SPAM_CONTENIDO_INADECUADO
+}
